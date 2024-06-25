@@ -34,3 +34,4 @@ Notes on how to add a new directory post
           payload: |
             {"name":"${{ vars.POST5_TITLE }}","body":${{ toJson(steps.lemmyDirectory5.outputs.content) }},"nsfw":false,"post_id":${{ vars.POST5_ID }},"language_id":0}
 ```
+* Create the new page in GitHub
